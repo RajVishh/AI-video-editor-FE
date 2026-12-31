@@ -396,8 +396,8 @@
 .primary-button {
   padding: 16px 18px;
   border-radius: 18px;
-  background: linear-gradient(135deg, #0f766e, #1d4ed8);
-  color: white;
+  background: #fbbf24;
+  color: black;
   font: inherit;
   font-weight: 600;
 }
